@@ -34,7 +34,7 @@ ${uniqueDefinition}
  * '''Definition text for unique:'''
   * You can define unique fields within a recordType by adding a unique group to it. This unique group requires a unique term, which specifies the field that must be unique. Alternatively, you can further refine the unique term by linking it to additional fields. For example, you could define a userId as unique within a user recordType and use combineTerms to include restrictions based on domain.
   * The base of this functionality relies on the concept of collectStorageTerms that act like a filter to detect any conflicts for the value of a field. These storage terms are what we reference in both uniqueTerms and combineTerms.
-  * !style_meta[Important:] StorageTerms linked in both uniqueTerm and combineTerm must be specified in the recordType definition and in the validationType definition for "new" and "update".
+  * !style_meta[Important:] StorageTerms linked in both uniqueTerm and combineTerm must be specified only in the recordType definition.
 
 !***> How to set up unique and its terms:
 !include -seamless .CoraTests.BuiltInMetadata.BuiltInMetadataFunctionality.Unique.SettingUpUnique
