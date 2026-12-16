@@ -40,7 +40,7 @@ The formats that images are converted to are:
 !define largeMimeType {image/jpeg}
 !define largeHeight {1546}
 !define largeWidth {1200}
-!define jp2FileSize {375895}
+!define jp2FileSize {1331511}
 !define jp2MimeType {image/jp2}
 !define jp2Height {644}
 !define jp2Width {500}
@@ -97,7 +97,7 @@ The formats that images are converted to are:
 !define largeFileSize {394399}
 !define largeHeight {1130}
 !define largeWidth {1200}
-!define jp2FileSize {1297962}
+!define jp2FileSize {1431846}
 !define jp2MimeType {image/jp2}
 !define jp2Height {1690}
 !define jp2Width {1795}
